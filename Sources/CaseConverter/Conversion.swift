@@ -39,7 +39,6 @@ public enum ConversionCase: String {
 
     /// Converts the `Substring` to the specified naming convention.
     @inlinable
-    @inline(__always)
     public func convert(_ value: Substring) -> String {
         switch self {
         case .kebab: Kebab.convert(value)
@@ -174,7 +173,7 @@ func transform(
 
 func lowercase(_ value: inout String, _ word: Substring) {
     let last = word.index(before: word.endIndex)
-    if _slowPath(last < word.endIndex && word[last] == "Σ") {
+    if last < word.endIndex && _slowPath(word[last] == "Σ") {
         value.append(word[..<last].lowercased())
         value.append("ς")
     } else {
@@ -194,7 +193,6 @@ func capitalize(_ value: inout String, _ word: Substring) {
     value.append(word[i].uppercased())
     i = word.index(after: i)
     if i < word.endIndex {
-        // value.append(word[i...].lowercased())
         lowercase(&value, word[i...])
     }
 }

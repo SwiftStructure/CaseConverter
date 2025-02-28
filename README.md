@@ -22,3 +22,10 @@ ConversionCase.kebab.convert(input) // "hello-world-example"
 - Title Case (space-separated capitalized)
 - Train-Case (hyphen-separated capitalized)
 - UpperCamelCase/PascalCase (all words capitalized)
+
+
+## Acknowledgements
+
+- This project is a **Swift implementation** inspired by the core algorithm
+  of [withoutboats/heck](https://github.com/withoutboats/heck).
+  Special thanks to the original authors for their work.
