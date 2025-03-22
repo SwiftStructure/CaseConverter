@@ -19,7 +19,7 @@
 /// - Train-Case (hyphen-separated capitalized)
 /// - UpperCamelCase/PascalCase (all words capitalized)
 @frozen
-public enum ConversionCase: String {
+public enum ConversionCase: String, CaseIterable {
     /// kebab-case
     case kebab
     /// lowerCamelCase
