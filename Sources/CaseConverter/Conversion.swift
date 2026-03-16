@@ -59,6 +59,7 @@ public enum ConversionCase: String, CaseIterable {
         convert(value[...])
     }
 }
+
 /// A type that can be converted between various naming conventions.
 ///
 /// # Examples
